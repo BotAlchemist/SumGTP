@@ -32,8 +32,8 @@
   width: 32px;
   height: 32px;
   border-radius: 10px;
-  background: conic-gradient(from 210deg, rgba(74,222,128,0.9), rgba(74,222,128,0.1), rgba(74,222,128,0.8));
-  box-shadow: 0 0 18px rgba(74,222,128,0.3);
+  background: conic-gradient(from 210deg, rgba(250,204,21,0.9), rgba(250,204,21,0.1), rgba(250,204,21,0.8));
+  box-shadow: 0 0 18px rgba(250,204,21,0.3);
   flex-shrink: 0;
 }
 
@@ -147,8 +147,8 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(74,222,128,0.4), rgba(74,222,128,0.1));
-  border: 1px solid rgba(74,222,128,0.3);
+  background: linear-gradient(135deg, rgba(250,204,21,0.4), rgba(250,204,21,0.1));
+  border: 1px solid rgba(250,204,21,0.3);
 }
 
 /* ===== Messages area ===== */
@@ -206,8 +206,8 @@
 }
 
 .message-user .bubble {
-  background: rgba(74,222,128,0.14);
-  border: 1px solid rgba(74,222,128,0.22);
+  background: rgba(250,204,21,0.14);
+  border: 1px solid rgba(250,204,21,0.22);
   border-top-right-radius: 4px;
   color: var(--text-primary);
 }
@@ -224,7 +224,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #4ade80;
+  background: #facc15;
   animation: dot 1.2s ease-in-out infinite;
 }
 
@@ -257,8 +257,8 @@
 }
 
 .composer-form:focus-within {
-  border-color: rgba(74,222,128,0.45);
-  box-shadow: 0 0 0 3px rgba(74,222,128,0.08);
+  border-color: rgba(250,204,21,0.45);
+  box-shadow: 0 0 0 3px rgba(250,204,21,0.08);
 }
 
 .composer-input {
@@ -284,7 +284,7 @@
   height: 34px;
   border-radius: 8px;
   border: none;
-  background: #4ade80;
+  background: #facc15;
   color: #0a0c10;
   display: flex;
   align-items: center;

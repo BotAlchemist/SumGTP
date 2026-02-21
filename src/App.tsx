@@ -33,10 +33,10 @@ function getBotReply(): string {
 function BotIcon() {
   return (
     <svg className="bot-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <rect width="40" height="40" rx="12" fill="rgba(74,222,128,0.15)" />
-      <circle cx="20" cy="15" r="5" fill="#4ade80" />
-      <rect x="11" y="22" width="18" height="3" rx="1.5" fill="#4ade80" opacity="0.7" />
-      <rect x="13" y="27" width="14" height="3" rx="1.5" fill="#4ade80" opacity="0.4" />
+      <rect width="40" height="40" rx="12" fill="rgba(250,204,21,0.15)" />
+      <circle cx="20" cy="15" r="5" fill="#facc15" />
+      <rect x="11" y="22" width="18" height="3" rx="1.5" fill="#facc15" opacity="0.7" />
+      <rect x="13" y="27" width="14" height="3" rx="1.5" fill="#facc15" opacity="0.4" />
     </svg>
   )
 }
